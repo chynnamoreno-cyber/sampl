@@ -1,0 +1,27 @@
+Incase ayaw type this on the terminal. Pwede din sa powershell para lahatan: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+npm create vite@latest
+framework:
+REACT
+variant:
+JAVASCRIPT
+
+npm install
+npm run dev
+
+Database: Atlas MongoDB
+- kailangan mag sign up
+
+Copy the credentials pag nakarating na sa Connect to (Clustername)
+Username: chynnamoreno_db_user
+password: DUILSnUHn7AnFgJ2
+
+connect - drivers
+node js (wala na gagalawin kasi latest na yun)
+npm install mongodb
+
+copy connection string
+Gawa ng .env 
+paste it like this (DATABASE = Connection string) then sa mongodb.net/? lagyan ng db name sa gitna ng / at ?
+if ever pag may nakasulat na <database username><database password> palitan ng canopy paste kanina
+mongodb.net
